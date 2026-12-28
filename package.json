@@ -1,0 +1,14 @@
+{
+  "name": "search-fragments-check-notes-action",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Action that cross-checks changed Markdown notes with Search Fragments.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

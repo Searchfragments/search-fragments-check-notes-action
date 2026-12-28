@@ -1,0 +1,4 @@
+node_modules/
+.tavily/
+*.log
+.DS_Store
