@@ -1,0 +1,20 @@
+name: Check notes
+on:
+  pull_request:
+    paths:
+      - 'notes/**/*.md'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  check-notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Searchfragments/search-fragments-check-notes-action@cursor/check-notes-action-d494
+        with:
+          paths: notes/**/*.md
+          run_tag: gha-e2e-check-notes
+          github_token: ${{ github.token }}
