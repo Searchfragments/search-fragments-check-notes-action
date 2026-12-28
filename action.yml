@@ -1,6 +1,6 @@
 name: 'Search Fragments Check Notes'
 author: 'Search Fragments'
-description: 'Cross-check changed Markdown notes against every AI and primary source. Each point comes back Found, Leads, Contradicted, or Not reachable, with sources.'
+description: 'Checks changed Markdown notes against AI and sources: Found, Leads, Contradicted or Not reachable.'
 
 branding:
   icon: 'check-circle'
