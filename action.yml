@@ -1,0 +1,41 @@
+name: 'Search Fragments Check Notes'
+author: 'Search Fragments'
+description: 'Cross-check changed Markdown notes against every AI and primary source. Each point comes back Found, Leads, Contradicted, or Not reachable, with sources.'
+
+branding:
+  icon: 'check-circle'
+  color: 'blue'
+
+inputs:
+  paths:
+    description: 'Comma- or newline-separated glob pattern(s) for changed Markdown files.'
+    required: false
+    default: '**/*.md'
+  max_notes:
+    description: 'Maximum changed notes checked per run.'
+    required: false
+    default: '10'
+  fail_on:
+    description: 'When set to contradicted, fail the job if any checked note has a Contradicted verdict. none leaves the job green.'
+    required: false
+    default: 'none'
+  write_verdict_block:
+    description: 'When true, insert or update a Checked by Search Fragments verdict block in each checked note.'
+    required: false
+    default: 'false'
+  api_key:
+    description: 'Optional Search Fragments API key, sent as Authorization Bearer when present. Without it, anonymous limits apply.'
+    required: false
+    default: ''
+  run_tag:
+    description: 'Optional measurement or test tag. When set, scan_document receives run_tag and the request sends x-sf-exclude-graph: 1.'
+    required: false
+    default: ''
+  github_token:
+    description: 'Token used to read changed pull request or push files and to post or update pull request comments.'
+    required: false
+    default: ${{ github.token }}
+
+runs:
+  using: 'node20'
+  main: 'src/index.mjs'
