@@ -1,5 +1,7 @@
 # Search Fragments Check Notes
 
+[![GitHub stars](https://img.shields.io/github/stars/Searchfragments/search-fragments-check-notes-action?style=social)](https://github.com/Searchfragments/search-fragments-check-notes-action/stargazers) [![Free at searchfragments.com](https://img.shields.io/badge/free-searchfragments.com-2f6fed)](https://searchfragments.com)
+
 Cross-check Markdown notes and second-brain pages against every AI and primary source. Each point comes back **Found**, **Leads**, **Contradicted**, or **Not reachable**, with sources.
 
 This Action reads the Markdown files changed in a pull request or push, sends each note to [Search Fragments](https://searchfragments.com), and posts one comment per checked note.
@@ -57,6 +59,8 @@ Notes over 100,000 characters are skipped, and the pull request comment says so.
 ## Privacy
 
 Note text is sent to `searchfragments.com` for checking. Document text is not stored in the logs.
+
+If Search Fragments saves you a search, a ⭐ on this repo helps other people find it.
 
 ## Support
 
